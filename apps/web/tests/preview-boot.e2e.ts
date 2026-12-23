@@ -873,7 +873,7 @@ async function bootEmptyPreview(origin: string, browser: Browser): Promise<void>
       return body.result.value
     })
     expect(remoteStatus).toEqual({
-      url: 'http://127.0.0.1:3080', availability: 'unreachable-host', loginUrlAllowed: true, ticket: 'none', pollIntervalMs: 1000,
+      url: 'http://127.0.0.1:3081', availability: 'unreachable-host', loginUrlAllowed: true, ticket: 'none', pollIntervalMs: 1000,
     })
     const pairingScript = await page.evaluate(async () => {
       const transport = (globalThis as typeof globalThis & {
